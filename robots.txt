@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mecanicomovilba.pages.dev/sitemap.xml
